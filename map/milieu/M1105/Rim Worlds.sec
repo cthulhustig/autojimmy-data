@@ -364,14 +364,15 @@ Hex  Name                 UWP       Remarks              {Ix} (Ex) [Cx] N B Z PB
 2626 Uri'vk               AA64944-9 Hi Pr / Uri9                        - K - 403   na G9 V           
 2627 Tanan                B763895-6 Ni                                  - - - 202   na F5 V           
 2629 Ehrlich              C995864-8 Pa Ph Pi / Mr T                     - - - 411   Mg G3 VI          
-2630 Sensei               B878962-8 Hi In / Mr Sa                       - - - 803   Rr M0 V           
+2630 Sensei               A878962-8 Hi In / Mr Sa                       - - - 803   Rr M0 V           
 2722 Berelate             C554755-9 Ag / Tz                             - - - 513   Ls K5 V           
 2724 Lammas               DA00311-8 Lo Va / Tz                          - - - 314   na F0 II D D      
 2725 Wyntryngham          C7639E9-8 Hi Pr / Pz                          - - A 523   na F4 IV M3 V     
 2726 Rajpur               C651823-A Pr In                               - - - 312   na K7 V M3 V      
-2728 Derthe Belt          D000500-9 As Ni Va / Pz                       - - A 733   na M2 V           
+2728 Derthe Belt          B000500-B As Ni Va / Pz                       - - A 733   na G2 V K3 IV M2 V
 2821 Julio                C57A520-9 Ni Wa / Tz                          - - - 100   Ls K7 V K3 VI     
 2823 Wayfinder            A663831-C Ri Ph / Ht                          - K - 700   Ls G6 V G9 V      
+2826 Astimov              B77788A-9 In                                  - - - 623   na F4 V M5 V      
 2922 Wolf 965             X200000-0 Ba Va                               - - - 802   Ls K7 II          
 2923 Fabriano             B767623-9 Ag Ga Ni Ri / T                     - - - 501   Ls A1 V           
 2929 Rostov               D8697C7-6 Ri                                  - - - 101   na G3 V K7 V      
@@ -462,7 +463,7 @@ Hex  Name                 UWP       Remarks              {Ix} (Ex) [Cx] N B Z PB
 2636 Il Po                A763733-B Ri                                  - - - 700   Fw K0 IV M8 VI    
 2638 Cascade              D761720-5 Ri / Lt                             - V - 403   Fw G2 V           
 2640 Senwen               C88485A-8 Ri Pa Ph                            - - - 101   Fw F1 V K7 V      
-2731 Berenice             B7649FA-9 Hi Pr Cp / Fo                       - - R 304   Rr F7 V           
+2731 Berenice             A7649FA-9 Hi Pr Cp / Fo                       - - R 304   Rr F7 V           
 2732 Bimler's World       B7568B6-6 Ga Pa Ph / Pz T                     - - A 500   Rr A3 V G1 VI     
 2733 Coffman              C000400-9 As Ni Va                            - - - 604   na M7 V M8 V      
 2737 Noosa                D678643-6 Ag Ni                               - - - 612   na K1 V           

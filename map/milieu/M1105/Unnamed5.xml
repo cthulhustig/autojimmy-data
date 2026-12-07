@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<Sector Tags="OTU" Abbreviation="Unn6">
-  <Name>Unnamed (-13, 4)</Name>
+<Sector Tags="OTU" Abbreviation="Unn5" Label="Unnamed">
+  <Name>Unnamed5</Name>
   <Name>Unnamed</Name>
   <Credits />
-  <X>-13</X>
+  <X>-14</X>
   <Y>4</Y>
   <DataFile Author="Geir Lanesskog" Milieu="M1105" />
   <Subsectors />
